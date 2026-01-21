@@ -13,9 +13,6 @@ class Homepage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text("CataLog App"),
-         backgroundColor: Colors.blue,
-         centerTitle: true,
-         foregroundColor: Colors.white,
       ),
       body: Center(
           child: Container(
